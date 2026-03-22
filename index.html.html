@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<!-- saved from url=(0055)file:///C:/Users/user/OneDrive/Desktop/Electricity.html -->
+<html lang="tr" class="h-full"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ChargeX + Kondansatör Ustası (Yerel + Kalıcı)</title>
+<script src="./ChargeX + Kondansatör Ustası (Yerel + Kalıcı)_files/3.4.17"></script>
+<link href="./ChargeX + Kondansatör Ustası (Yerel + Kalıcı)_files/css2" rel="stylesheet">
+<style>
+  *{box-sizing:border-box;}
+  body{font-family:'Rajdhani',sans-serif; background:#000; color:white;}
+  .title-font{font-family:'Orbitron',monospace;}
+  .pulse-glow{animation:pulse-glow 1.5s ease-in-out infinite;}
+  @keyframes pulse-glow{0%,100%{box-shadow:0 0 20px currentColor,0 0 40px currentColor}50%{box-shadow:0 0 40px currentColor,0 0 80px currentColor}}
+  .charging .charge-particle{animation:charge-flow 0.5s ease-in-out infinite;}
+  @keyframes charge-flow{0%{transform:translateY(100%);opacity:0}50%{opacity:1}100%{transform:translateY(-100%);opacity:0}}
+  .spark-effect{animation:spark 0.3s ease-out;}
+  @keyframes spark{0%,100%{opacity:0;transform:scale(0)}50%{opacity:1;transform:scale(1)}}
+  .float-animation{animation:float 3s ease-in-out infinite;}
+  @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+  .capacitor-plate{transition:all 0.3s ease;}
+  .charged .capacitor-plate{animation:pulse-glow 1.5s ease-in-out infinite;}
+  .progress-fill{transition:width 0.1s linear;}
+</style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.absolute{position:absolute}.relative{position:relative}.left-0{left:0px}.right-0{right:0px}.top-1\/2{top:50%}.mx-1{margin-left:0.25rem;margin-right:0.25rem}.my-2{margin-top:0.5rem;margin-bottom:0.5rem}.mb-1{margin-bottom:0.25rem}.mb-2{margin-bottom:0.5rem}.mb-4{margin-bottom:1rem}.mt-1{margin-top:0.25rem}.mt-2{margin-top:0.5rem}.ml-2{margin-left:0.5rem}.flex{display:flex}.grid{display:grid}.hidden{display:none}.h-1{height:0.25rem}.h-2{height:0.5rem}.h-24{height:6rem}.h-3{height:0.75rem}.h-full{height:100%}.min-h-screen{min-height:100vh}.w-16{width:4rem}.w-2{width:0.5rem}.w-4{width:1rem}.w-full{width:100%}.-translate-y-1\/2{--tw-translate-y:-50%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.cursor-pointer{cursor:pointer}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.flex-col{flex-direction:column}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-2{gap:0.5rem}.overflow-hidden{overflow:hidden}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-sm{border-radius:0.125rem}.rounded-xl{border-radius:0.75rem}.border-l{border-left-width:1px}.border-r{border-right-width:1px}.border-slate-800{--tw-border-opacity:1;border-color:rgb(30 41 59 / var(--tw-border-opacity, 1))}.bg-emerald-400{--tw-bg-opacity:1;background-color:rgb(52 211 153 / var(--tw-bg-opacity, 1))}.bg-emerald-500{--tw-bg-opacity:1;background-color:rgb(16 185 129 / var(--tw-bg-opacity, 1))}.bg-slate-700{--tw-bg-opacity:1;background-color:rgb(51 65 85 / var(--tw-bg-opacity, 1))}.bg-slate-800{--tw-bg-opacity:1;background-color:rgb(30 41 59 / var(--tw-bg-opacity, 1))}.bg-yellow-400{--tw-bg-opacity:1;background-color:rgb(250 204 21 / var(--tw-bg-opacity, 1))}.bg-yellow-500{--tw-bg-opacity:1;background-color:rgb(234 179 8 / var(--tw-bg-opacity, 1))}.bg-gradient-to-r{background-image:linear-gradient(to right, var(--tw-gradient-stops))}.from-emerald-500{--tw-gradient-from:#10b981 var(--tw-gradient-from-position);--tw-gradient-to:rgb(16 185 129 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.to-yellow-400{--tw-gradient-to:#facc15 var(--tw-gradient-to-position)}.p-2{padding:0.5rem}.p-4{padding:1rem}.px-4{padding-left:1rem;padding-right:1rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.text-center{text-align:center}.text-2xl{font-size:1.5rem;line-height:2rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.font-bold{font-weight:700}.text-emerald-400{--tw-text-opacity:1;color:rgb(52 211 153 / var(--tw-text-opacity, 1))}.text-slate-300{--tw-text-opacity:1;color:rgb(203 213 225 / var(--tw-text-opacity, 1))}.text-slate-400{--tw-text-opacity:1;color:rgb(148 163 184 / var(--tw-text-opacity, 1))}.text-slate-900{--tw-text-opacity:1;color:rgb(15 23 42 / var(--tw-text-opacity, 1))}.text-red-500{--tw-text-opacity:1;color:rgb(239 68 68 / var(--tw-text-opacity, 1))}.hover\:bg-emerald-400:hover{--tw-bg-opacity:1;background-color:rgb(52 211 153 / var(--tw-bg-opacity, 1))}.hover\:bg-yellow-400:hover{--tw-bg-opacity:1;background-color:rgb(250 204 21 / var(--tw-bg-opacity, 1))}@media (min-width: 768px){.md\:w-64{width:16rem}.md\:w-80{width:20rem}.md\:flex-row{flex-direction:row}}</style></head>
+<body class="h-full flex flex-col">
+
+<!-- Ana alan -->
+<div class="flex w-full flex-col md:flex-row min-h-screen">
+
+  <!-- Sol Bar: Paylaşımlar -->
+  <div class="sidebar w-full md:w-64 p-4 border-r border-slate-800">
+    <h2 class="text-2xl font-bold mb-4">⚡ ChargeX Yerel</h2>
+    <div>
+      <textarea id="postInput" placeholder="Elektrik yükü hakkında bir şey yaz..." class="w-full p-2 rounded-xl bg-slate-800 mb-2"></textarea>
+      <button onclick="addPost()" class="w-full bg-emerald-500 hover:bg-emerald-400 text-slate-900 font-bold py-2 rounded-xl mb-4">Paylaş</button>
+    </div>
+    <div id="feed" class="flex flex-col gap-2"><div class="bg-slate-800 p-2 rounded-xl mb-2"><p>Buongiorno</p>
+        <span class="text-sm text-slate-400">❤️ 0</span>
+        <span class="ml-2 cursor-pointer text-red-500" onclick="likePost(0)"> Beğen</span></div><div class="bg-slate-800 p-2 rounded-xl mb-2"><p>Hi</p>
+        <span class="text-sm text-slate-400">❤️ 0</span>
+        <span class="ml-2 cursor-pointer text-red-500" onclick="likePost(1)"> Beğen</span></div><div class="bg-slate-800 p-2 rounded-xl mb-2"><p>Merhaba</p>
+        <span class="text-sm text-slate-400">❤️ 2</span>
+        <span class="ml-2 cursor-pointer text-red-500" onclick="likePost(2)"> Beğen</span></div></div>
+  </div>
+
+  <!-- Sağ Bar: Oyun Paneli -->
+  <div class="rightbar w-full md:w-80 p-4 border-l border-slate-800">
+    <h3 class="text-lg font-bold mb-2">⚡ Kondansatör Oyunu</h3>
+    <button onclick="startGame()" class="w-full bg-yellow-500 hover:bg-yellow-400 text-slate-900 font-bold py-2 px-4 rounded-xl mb-2">Oyunu Başlat</button>
+    <div id="game-ui" class="hidden mt-2">
+      <p id="question-text" class="mb-2"></p>
+      <div id="capacitor-visual" class="flex justify-center items-center my-2">
+        <div class="relative">
+          <div class="absolute left-0 top-1/2 w-16 h-1 bg-emerald-500 -translate-y-1/2"></div>
+          <div class="capacitor-plate w-4 h-24 bg-emerald-400 rounded-sm"></div>
+        </div>
+        <div id="electric-field" class="w-16 h-24 mx-1 relative overflow-hidden flex items-center justify-center">
+          <div class="charge-particle absolute w-2 h-2 bg-yellow-400 rounded-full" style="animation-delay:0s"></div>
+          <div class="charge-particle absolute w-2 h-2 bg-yellow-400 rounded-full" style="animation-delay:0.2s"></div>
+          <div class="charge-particle absolute w-2 h-2 bg-yellow-400 rounded-full" style="animation-delay:0.4s"></div>
+        </div>
+        <div class="relative">
+          <div class="capacitor-plate w-4 h-24 bg-emerald-400 rounded-sm"></div>
+          <div class="absolute right-0 top-1/2 w-16 h-1 bg-emerald-500 -translate-y-1/2"></div>
+        </div>
+      </div>
+      <div id="charge-controls" class="hidden text-center mb-2">
+        <button id="charge-btn" class="bg-yellow-500 hover:bg-yellow-400 text-slate-900 font-bold py-2 px-4 rounded-xl">ŞARJ ET</button>
+        <p class="text-slate-400 text-sm mt-1">Hedef şarj seviyesine ulaş!</p>
+      </div>
+      <div id="charge-indicator" class="hidden mb-2">
+        <div class="flex justify-between text-sm mb-1"><span class="text-slate-400">Şarj Seviyesi</span><span id="charge-percent" class="text-emerald-400 font-bold">0%</span></div>
+        <div class="h-3 bg-slate-700 rounded-full overflow-hidden">
+          <div id="charge-bar" class="progress-fill h-full bg-gradient-to-r from-emerald-500 to-yellow-400 rounded-full" style="width:0%"></div>
+        </div>
+      </div>
+      <div id="info-box" class="p-2 bg-slate-700 rounded-lg text-center mb-2">
+        <p id="info-text" class="text-slate-300"></p>
+      </div>
+      <div id="answer-options" class="grid grid-cols-2 gap-2 mb-2"></div>
+      <div id="next-controls" class="hidden"><button onclick="nextQuestion()" class="w-full bg-emerald-500 hover:bg-emerald-400 text-slate-900 font-bold py-2 rounded-xl">Sonraki Soru</button></div>
+    </div>
+  </div>
+
+</div>
+
+<script>
+  // 🚀 Yerel + Kalıcı Paylaşım
+  let posts = JSON.parse(localStorage.getItem('posts') || '[]');
+  function addPost(){
+    const text=document.getElementById('postInput').value.trim();
+    if(!text){ alert('Lütfen bir şey yaz!'); return; }
+    const post={text,date:new Date().toISOString(),likes:0};
+    posts.unshift(post);
+    localStorage.setItem('posts',JSON.stringify(posts));
+    document.getElementById('postInput').value='';
+    renderFeed();
+  }
+  function renderFeed(){
+    const feed=document.getElementById('feed'); feed.innerHTML='';
+    posts.forEach((p,i)=>{
+      const div=document.createElement('div');
+      div.className="bg-slate-800 p-2 rounded-xl mb-2";
+      div.innerHTML=`<p>${p.text}</p>
+        <span class="text-sm text-slate-400">❤️ ${p.likes}</span>
+        <span class="ml-2 cursor-pointer text-red-500" onclick="likePost(${i})"> Beğen</span>`;
+      feed.appendChild(div);
+    });
+  }
+  function likePost(i){
+    posts[i].likes++;
+    localStorage.setItem('posts',JSON.stringify(posts));
+    renderFeed();
+  }
+  renderFeed(); // Sayfa yüklenince geri yükle
+</script>
+
+<script>
+  // 🔋 Kondansatör Oyunu (yerel)
+let gameState={score:0,lives:3,level:1,currentQuestion:null,chargeLevel:0,targetCharge:0,isCharging:false,questionCount:0};
+const questionTypes=['calculate_capacitance','calculate_charge','calculate_voltage','series_parallel','charge_game'];
+function randInt(min,max){return Math.floor(Math.random()*(max-min+1))+min;}
+function generateQuestion(){const type=questionTypes[randInt(0,questionTypes.length-1)]; let q={};
+switch(type){
+  case'calculate_capacitance':{const Q=randInt(1,10)*gameState.level; const V=randInt(2,10); q={type:'multiple_choice',text:`Bir kondansatörde ${Q} μC yük ve ${V} V gerilim varsa, kapasitansı kaç μF'dır?`,answer:Q/V,unit:'μF'}; break;}
+  case'calculate_charge':{const C=randInt(1,10); const V=randInt(2,10)*gameState.level; q={type:'multiple_choice',text:`${C} μF kapasitanslı kondansatöre ${V} V gerilim uygulanırsa, depolanan yük kaç μC'dir?`,answer:C*V,unit:'μC'}; break;}
+  case'calculate_voltage':{const C=randInt(2,8); const Q=randInt(1,5)*C*gameState.level; q={type:'multiple_choice',text:`${C} μF kapasitanslı kondansatörde ${Q} μC yük varsa, gerilim kaç V'tur?`,answer:Q/C,unit:'V'}; break;}
+  case'series_parallel':{const C1=randInt(2,10); const C2=randInt(2,10); const isParallel=Math.random()>0.5; const ans=isParallel?C1+C2:(C1*C2)/(C1+C2); q={type:'multiple_choice',text:`${C1} μF ve ${C2} μF kondansatörler ${isParallel?'paralel':'seri'} bağlandığında toplam kapasitans kaç μF'dır?`,answer:Math.round(ans*100)/100,unit:'μF'}; break;}
+  case'charge_game':{const target=randInt(30,90); q={type:'charge',text:`Kondansatörü %${target} seviyesine şarj et!`,targetCharge:target}; break;}
+}
+if(q.type==='multiple_choice'){const options=[q.answer]; while(options.length<4){let f=Math.round((q.answer*(0.5+Math.random()))*100)/100; if(f>0&&!options.includes(f)) options.push(f);} q.options=options.sort(()=>Math.random()-0.5);}
+return q;}
+function showQuestion(){const q=generateQuestion();gameState.currentQuestion=q;
+document.getElementById('game-ui').classList.remove('hidden');
+document.getElementById('question-text').textContent=q.text;
+document.getElementById('info-text').textContent='';
+const opts=document.getElementById('answer-options'); opts.innerHTML='';
+document.getElementById('charge-controls').classList.add('hidden'); document.getElementById('charge-indicator').classList.add('hidden');
+const cap=document.getElementById('capacitor-visual'); cap.classList.remove('charging','charged');
+
+if(q.type==='multiple_choice'){
+  q.options.forEach(o=>{const b=document.createElement('button');
+  b.className='bg-slate-700 hover:bg-slate-600 p-2 rounded-xl text-sm font-bold w-full';
+  b.textContent=`${o} ${q.unit||''}`; b.onclick=()=>checkAnswer(o); opts.appendChild(b);});
+} else if(q.type==='charge'){gameState.chargeLevel=0; gameState.targetCharge=q.targetCharge;
+document.getElementById('charge-controls').classList.remove('hidden'); document.getElementById('charge-indicator').classList.remove('hidden');
+updateChargeDisplay(); setupChargeButton();}
+}
+function startGame(){gameState={score:0,lives:3,level:1,currentQuestion:null,chargeLevel:0,targetCharge:0,isCharging:false,questionCount:0}; showQuestion();}
+function setupChargeButton(){const btn=document.getElementById('charge-btn'); const cap=document.getElementById('capacitor-visual'); let ci;
+const start=()=>{if(gameState.chargeLevel>=100) return; gameState.isCharging=true; cap.classList.add('charging'); ci=setInterval(()=>{if(gameState.chargeLevel<100){gameState.chargeLevel+=2; updateChargeDisplay();}else stop();},50);};
+const stop=()=>{clearInterval(ci);gameState.isCharging=false; cap.classList.remove('charging'); if(gameState.chargeLevel>0) checkChargeResult();};
+btn.onmousedown=start; btn.onmouseup=stop; btn.onmouseleave=stop;
+btn.ontouchstart=e=>{e.preventDefault();start()}; btn.ontouchend=stop;}
+function updateChargeDisplay(){document.getElementById('charge-percent').textContent=`${Math.round(gameState.chargeLevel)}%`; document.getElementById('charge-bar').style.width=`${gameState.chargeLevel}%`; if(gameState.chargeLevel>0) document.getElementById('capacitor-visual').classList.add('charged');}
+function checkChargeResult(){const t=gameState.targetCharge,a=gameState.chargeLevel,d=Math.abs(t-a); document.getElementById('charge-controls').classList.add('hidden'); if(d<=5){alert(`Mükemmel! Puan +${100+(5-d)*10}`); gameState.score+=100+(5-d)*10;}else if(d<=15){alert('İyi! +50'); gameState.score+=50;}else{gameState.lives--; alert(`Hedef: %${t}, Senin: %${Math.round(a)}`);} checkGameOver(); nextQuestion();}
+function checkAnswer(s){const c=gameState.currentQuestion.answer; if(s===c){gameState.score+=50*gameState.level; alert(`Doğru! +${50*gameState.level}`);}else{gameState.lives--; alert(`Yanlış! Doğru: ${c}`);} checkGameOver(); nextQuestion();}
+function nextQuestion(){gameState.questionCount++; if(gameState.questionCount%5===0) gameState.level++; showQuestion();}
+function checkGameOver(){if(gameState.lives<=0){alert(`Oyun Bitti! Puan: ${gameState.score}`); document.getElementById('game-ui').classList.add('hidden');}}
+</script>
+
+
+</body></html>
